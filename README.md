@@ -6,7 +6,7 @@ I'm a neuroscience undergraduate at **The University of Texas at Austin** explor
 
 | Project | Engineering focus |
 |---|---|
-| **Hands-Free Review** | Multimodal AI for spaced repetition: speech capture, text-to-speech, LLM-based answer evaluation, provider abstraction, and Anki integration. |
+| **[Hands-Free Review](https://github.com/mekongm/anki-handsfree-showcase)** | Multimodal AI for spaced repetition: speech capture, text-to-speech, LLM-based answer evaluation, provider abstraction, and Anki integration. |
 | **Academic Command Center** | Human-in-the-loop academic automation: evidence-backed deadline extraction, conflict resolution, prioritization, desktop UI, and agent-assisted study workflows. |
 | **AI-assisted media production** | Agent orchestration for research, scripting, motion design and automated editing; repeatable production workflows and quality gates. |
 | **Roblox software projects** | Luau client/server architecture, state machines, gameplay systems, procedural asset generation, regression testing and mobile UX. |
@@ -22,4 +22,4 @@ I'm a neuroscience undergraduate at **The University of Texas at Austin** explor
 
 I use AI-assisted development to accelerate prototyping, then validate behavior with tests, simulations, code review and hands-on feedback. I'm especially interested in helping fellow students learn how to use modern AI tools effectively and responsibly, moving from an idea to a useful working prototype.
 
-Some projects are maintained privately to protect personal learning data, collaborators and unreleased product work. This profile documents the public-facing engineering portfolio.
+The Hands-Free Review repository includes selected original source and offline regression tests. Other projects remain private to protect personal learning data, collaborators and unreleased product work.
