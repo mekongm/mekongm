@@ -1,6 +1,6 @@
 # Hi, I'm Mekong Mai
 
-I'm a neuroscience undergraduate at **The University of Texas at Austin** exploring the intersection of artificial intelligence, human learning, and software engineering. I build AI-powered tools for real problems, with a focus on reliable workflows, evaluation, and usable interfaces.
+I'm a biology undergraduate (pre-med) at **The University of Texas at Austin** exploring the intersection of artificial intelligence, human learning, and software engineering. I build AI-powered tools for real problems, with a focus on reliable workflows, evaluation, and usable interfaces.
 
 ## Selected projects
 
@@ -14,7 +14,7 @@ I'm a neuroscience undergraduate at **The University of Texas at Austin** explor
 ## Technical interests
 
 - Applied LLMs, multimodal AI, AI agents, model evaluation and prompt engineering
-- Human-computer interaction, accessible learning tools, cognitive science and neuroscience
+- Human-computer interaction, accessible learning tools, biology and learning science
 - Python, JavaScript, Luau, R, Git, automated testing and iterative software development
 - Human-in-the-loop systems, privacy-conscious engineering and reproducible workflows
 
